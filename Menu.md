@@ -1,5 +1,3 @@
-# Create Your First Menu with Imanity Framework
-
 Imanity Framework have a built-in Menu system to let you build menu in easier way
 
 * [Menu](https://github.com/IF-Project/ImanityFramework/wiki/Menu#menu)

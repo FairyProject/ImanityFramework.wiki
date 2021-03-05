@@ -2,7 +2,10 @@
 
 Imanity Framework have a built-in Menu system to let you build menu in easier way
 
-* Menu
+* [Menu](https://github.com/IF-Project/ImanityFramework/wiki/Menu#menu)
+* [PaginatedMenu](https://github.com/IF-Project/ImanityFramework/wiki/Menu#paginatedmenu)
+* [PaginatedListMenu](https://github.com/IF-Project/ImanityFramework/wiki/Menu#paginatedlistmenu)
+
 
 ## Menu
 
@@ -94,6 +97,8 @@ public class ExampleMenu extends Menu {
 }
 ```
 
+## PaginatedMenu
+
 You can also create a menu with multiple pages with Imanity Framework!
 simply extends `PaginatedMenu`
 
@@ -150,6 +155,8 @@ public class ExamplePaginatedMenu extends PaginatedMenu {
 }
 ```
 
+## PaginatedListMenu
+
 In some case you might want to display a list of soemthing in to menu
 then you can use `PaginatedListMenu` to display it
 
@@ -183,4 +190,10 @@ public class ExamplePaginatedListMenu extends PaginatedListMenu {
 }
 ```
 
-That's all, simple and easy!
+## Menu Function
+
+To open the menu ``new ExampleMenu().open(Player);``
+
+To get all menu by type ``Menu.getMenusByType(ExampleMenu.class)``
+
+That's all, simple, easy but powerful!

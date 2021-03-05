@@ -4,6 +4,8 @@ Imanity Framework have a built-in Menu system to let you build menu in easier wa
 
 * Menu
 
+## Menu
+
 All you need to do is create a class that extends `Menu` and override several methods
 
 Example:

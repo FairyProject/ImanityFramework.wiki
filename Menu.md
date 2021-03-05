@@ -5,6 +5,7 @@ Imanity Framework have a built-in Menu system to let you build menu in easier wa
 * [Menu](https://github.com/IF-Project/ImanityFramework/wiki/Menu#menu)
 * [PaginatedMenu](https://github.com/IF-Project/ImanityFramework/wiki/Menu#paginatedmenu)
 * [PaginatedListMenu](https://github.com/IF-Project/ImanityFramework/wiki/Menu#paginatedlistmenu)
+* [Menu Function](https://github.com/IF-Project/ImanityFramework/wiki/Menu#menu-function)
 
 
 ## Menu
